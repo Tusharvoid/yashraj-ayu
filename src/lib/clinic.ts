@@ -28,7 +28,7 @@ export const PRIMARY_CLINIC_ADDRESS = CLINIC_STREET_ADDRESS
 
 export const PRIMARY_CLINIC_MAP_OPEN_URL = CLINIC_LOCATIONS[0].mapUrl
 
-export const CLINIC_PHONES = ['+91 9011932151', '+91 9637711394']
+export const CLINIC_PHONES = ['+91 9011932151', '+91 8149082151']
 
 export const CLINIC_EMAILS = ['rajubhusanar@gmail.com']
 
